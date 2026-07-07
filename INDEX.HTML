@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delhi Metro Route Finder</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🚇 Delhi Metro Route Finder</h1>
+
+        <div class="metro-card">
+
+            <div class="input-group">
+
+                <label>Source Station</label>
+
+                <select id="source">
+                    <option value="">Select Source Station</option>
+                </select>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Destination Station</label>
+
+                <select id="destination">
+                    <option value="">Select Destination Station</option>
+                </select>
+
+            </div>
+
+            <button onclick="findRoute()">
+                Find Route
+            </button>
+
+        </div>
+
+        <div id="output">
+
+        </div>
+
+    </div>
+
+    <script src="index.js"></script>
+
+</body>
+
+</html>
